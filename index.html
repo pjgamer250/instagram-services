@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Instagram Service</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Instagram Service</h1>
+
+<label>Select Service</label>
+<select id="service">
+    <option value="Followers">Followers</option>
+    <option value="Views">Views</option>
+    <option value="Likes">Likes</option>
+    <option value="Comments">Comments</option>
+    <option value="Saves">Saves</option>
+</select>
+
+
+<label>Instagram Link</label>
+<input type="text" id="link" placeholder="Paste Instagram link">
+
+
+<label>Quantity</label>
+<select id="quantity">
+    <option value="100">100</option>
+    <option value="200">200</option>
+    <option value="500">500</option>
+    <option value="1000">1000</option>
+    <option value="10000">10K</option>
+    <option value="100000">100K</option>
+    <option value="200000">200K</option>
+    <option value="400000">400K</option>
+</select>
+
+
+<h2>Total: ₹<span id="total">0</span></h2>
+
+<button onclick="addOrder()">Add Order</button>
+
+<div id="orders"></div>
+
+<button onclick="sendOrder()">Order Now</button>
+
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,50 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#f2f2f2;
+    margin:0;
+}
+
+.container{
+    width:90%;
+    max-width:400px;
+    margin:30px auto;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 10px #aaa;
+}
+
+h1{
+    text-align:center;
+}
+
+label{
+    display:block;
+    margin-top:15px;
+}
+
+input, select, button{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    border-radius:8px;
+    border:1px solid #ccc;
+    box-sizing:border-box;
+}
+
+button{
+    background:#111;
+    color:white;
+    cursor:pointer;
+}
+
+#orders{
+    margin-top:20px;
+}
+
+.order{
+    background:#eee;
+    padding:10px;
+    margin-top:10px;
+    border-radius:10px;
+}
